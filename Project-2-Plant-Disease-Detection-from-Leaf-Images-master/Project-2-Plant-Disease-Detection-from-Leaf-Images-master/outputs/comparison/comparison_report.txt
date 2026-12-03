@@ -1,0 +1,37 @@
+PLANT DISEASE DETECTION - MODEL COMPARISON REPORT
+======================================================================
+
+OVERVIEW
+----------------------------------------------------------------------
+             Test Loss  Test Accuracy (%)  Macro Precision  Macro Recall  Macro F1-Score  Weighted F1-Score
+Model                                                                                                      
+CNN             0.4737              85.77            86.94          86.3           85.91              85.58
+MobileNetV2     4.1186              29.38             5.88          20.0            9.08              13.34
+
+CLASSES
+----------------------------------------------------------------------
+  0: Potato___Early_blight
+  1: Potato___Late_blight
+  2: Tomato___Early_blight
+  3: Tomato___Late_blight
+  4: Tomato___healthy
+
+CNN - PER-CLASS PERFORMANCE
+----------------------------------------------------------------------
+  Potato___Early_blight          P=0.8834  R=0.9600  F1=0.9201
+  Potato___Late_blight           P=0.8514  R=0.8400  F1=0.8456
+  Tomato___Early_blight          P=0.8931  R=0.7800  F1=0.8327
+  Tomato___Late_blight           P=0.9548  R=0.7352  F1=0.8307
+  Tomato___healthy               P=0.7643  R=1.0000  F1=0.8664
+
+MobileNetV2 - PER-CLASS PERFORMANCE
+----------------------------------------------------------------------
+  Potato___Early_blight          P=0.0000  R=0.0000  F1=0.0000
+  Potato___Late_blight           P=0.0000  R=0.0000  F1=0.0000
+  Tomato___Early_blight          P=0.0000  R=0.0000  F1=0.0000
+  Tomato___Late_blight           P=0.2938  R=1.0000  F1=0.4541
+  Tomato___healthy               P=0.0000  R=0.0000  F1=0.0000
+
+CONCLUSION
+----------------------------------------------------------------------
+Best model: CNN (+56.40% accuracy over the other)
